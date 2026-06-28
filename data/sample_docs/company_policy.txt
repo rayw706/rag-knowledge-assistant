@@ -1,0 +1,25 @@
+COMPANY HR POLICIES
+
+Annual Leave Policy:
+- Employees receive 21 days of annual leave per year.
+- Leave must be approved by the direct manager at least 2 weeks in advance.
+- Unused leave can be carried over to the next year up to a maximum of 10 days.
+
+Sick Leave Policy:
+- Employees are entitled to 14 days of sick leave per year.
+- A medical certificate is required after 3 consecutive sick days.
+- Sick leave does not carry over to the next year.
+
+Maternity and Paternity Leave:
+- Maternity leave is 90 days fully paid.
+- Paternity leave is 3 days paid.
+- Maternity leave can start up to 4 weeks before the due date.
+
+IT Support Policy:
+- For technical issues, contact it-support@company.com
+- Password resets take up to 2 hours during business hours.
+- VPN access requires written approval from your manager.
+
+Remote Work Policy:
+- Employees may work remotely up to 2 days per week.
+- Core hours are 9am to 3pm regardless of location.
